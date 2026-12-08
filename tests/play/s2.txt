@@ -1,0 +1,22 @@
+12000 move 447 306
+12500 press 447 306
+12800 release 447 306
+15000 move 447 306
+15500 press 447 306
+15800 release 447 306
+17000 shot dialog_closed
+17500 move 100 53
+18000 press 100 53
+18300 release 100 53
+19000 move 100 113
+19500 press 100 113
+19800 release 100 113
+21000 shot params_set
+22000 move 480 557
+22500 press 480 557
+22800 release 480 557
+30000 shot gen_030
+45000 shot gen_045
+60000 shot gen_060
+90000 shot gen_090
+120000 shot gen_120

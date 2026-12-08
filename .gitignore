@@ -1,0 +1,22 @@
+# Never commit copyrighted DF assets/binaries, large intermediates, or downloaded toolchains
+originals/
+build
+tools
+ir/
+oracle/*
+!oracle/*.txt
+*.apk
+*.tar.bz2
+*.tar.gz
+*.tar.xz
+*.wav
+*.png
+*.bmp
+*.log
+__pycache__/
+*.pyc
+.gradle/
+analysis/*/insn-map.tsv
+# Derived from the Dwarf Fortress binary: regenerated locally, never published
+analysis/
+src/gen/

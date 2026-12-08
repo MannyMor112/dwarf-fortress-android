@@ -1,0 +1,6 @@
+12000 move 447 306
+12500 press 447 306
+12800 release 447 306
+16000 shot after_click
+17000 key Return
+20000 shot after_enter

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.recomp.df" android:versionCode="1" android:versionName="0.1-df53.17">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="33" />
+    <application android:label="DF (recompiled)" android:extractNativeLibs="true"
+        android:allowBackup="false" android:hasCode="true">
+        <activity android:name="org.recomp.df.DFActivity" android:exported="true"
+            android:screenOrientation="sensorLandscape"
+            android:configChanges="orientation|screenSize|keyboard|keyboardHidden|screenLayout|uiMode"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+            android:windowSoftInputMode="adjustNothing">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
